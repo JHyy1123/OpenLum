@@ -18,10 +18,10 @@
     "apiKey": "xxxx"
   },
   "model": {
-    "provider": "DeepSeek",
-    "model": "deepseek-chat",
-    "baseUrl": "https://api.deepseek.com/v1",
-    "apiKey": ""
+    "provider": "QWEN2.5",
+    "model": "/model",
+    "baseUrl": "http://192.168.50.50:8000/v1",
+    "apiKey": "no-key-required"
   },
   "compaction": {
     "enabled": true,
